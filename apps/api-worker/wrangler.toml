@@ -1,0 +1,11 @@
+name = "medtracker-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-07"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "medtracker"
+database_id = "local-dev-placeholder"
+
+[vars]
+APP_ENV = "development"

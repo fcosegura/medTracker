@@ -1,0 +1,20 @@
+{
+  "name": "@medtracker/api-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev src/index.ts --persist-to=.wrangler/state",
+    "build": "wrangler deploy --dry-run",
+    "db:migrate:local": "wrangler d1 migrations apply medtracker --local",
+    "db:seed:local": "wrangler d1 execute medtracker --local --file ../../packages/db/migrations/0002_seed.sql"
+  },
+  "dependencies": {
+    "@medtracker/domain": "0.1.0",
+    "hono": "^4.6.10"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251106.0",
+    "wrangler": "^3.83.0"
+  }
+}
